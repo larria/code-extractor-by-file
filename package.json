@@ -1,0 +1,22 @@
+{
+  "name": "code-extractor-by-file",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "@vue/compiler-sfc": "^3.5.26",
+    "commander": "^14.0.2",
+    "fs-extra": "^11.3.3",
+    "json5": "^2.2.3",
+    "resolve": "^1.22.11"
+  }
+}
